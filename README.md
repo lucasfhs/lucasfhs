@@ -13,7 +13,7 @@
     <a href="https://www.lucasfhs.com/">
         <img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=white"/>
     </a>
-    <a href="https://www.linkedin.com/in/lucasfhs/">
+    <a href="https://www.linkedin.com/in/lucashfs/">
         <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
     </a>
     <a href="mailto:lucashfsdev@gmail.com">
