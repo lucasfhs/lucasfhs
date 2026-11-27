@@ -6,7 +6,7 @@
 </h3>
 
 <p align="center">
-    Computer Engineering — CEFET-MG 🇧🇷
+    Computer Engineering — CEFET-MG | UFCIMG 🇧🇷
 </p>
 
 <p align="center">
@@ -77,27 +77,7 @@ Machine Learning · Deep Learning · NLP · Transformers · BERT · FinBERT · T
 
 AWS EC2 · Amazon S3 · Oracle Cloud · Docker Compose · CI/CD
 
-## 🚀 Featured Projects
-
-### Financial Market Volatility Forecasting
-
-End-to-end data pipeline for financial news sentiment analysis and Brazilian stock market volatility forecasting using GARCH-X models and FinBERT.
-
-`Python` `R` `AWS` `MongoDB` `Scrapy` `NLP`
-
-### Scarlet — Autonomous Workflow Orchestration
-
-Experimental software development orchestration system combining AI agents, distributed workers, and persistent workflows.
-
-`Python` `Temporal` `PostgreSQL` `Docker` `AI Agents`
-
-[View Repository](https://github.com/lucasfhs/scarlet-playground)
-
-### Bolsômetro — Financial Market Monitoring
-
-Financial market monitoring platform focused on intraday Brazilian stock market data and real-time communication.
-
-`Python` `FastAPI` `Next.js` `React` `WebSocket`
+## 🚀 Competitons Projects
 
 ### Toxicity Classification — BERT + CLP
 
@@ -107,31 +87,6 @@ Deep learning solution for toxicity classification and demographic bias mitigati
 
 [View Kaggle Profile](https://www.kaggle.com/lucasfhs)
 
-### CineVerse API
-
-RESTful API for a movie-focused social networking platform, featuring authentication, automated testing, and modular architecture.
-
-`Node.js` `Express` `MongoDB` `JWT` `Jest`
-
-[View Repository](https://github.com/lucasfhs/cine-verse-api-restful)
-
-### Satellite Sensor Data Analyzer
-
-Desktop application for processing, managing, and visualizing satellite sensor data.
-
-`Java` `JavaFX` `PostgreSQL` `Hibernate`
-
-[View Repository](https://github.com/lucasfhs/satellite-sensor-data-analyzer)
-
-<p align="center">
-    <a href="https://www.lucasfhs.com/">
-        Explore my complete portfolio
-    </a>
-    ·
-    <a href="https://github.com/lucasfhs?tab=repositories">
-        View all repositories
-    </a>
-</p>
 
 ## 📊 GitHub Activity
 
