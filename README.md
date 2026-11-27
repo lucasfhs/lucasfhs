@@ -99,9 +99,4 @@ Deep learning solution for toxicity classification and demographic bias mitigati
     <img src="https://streak-stats.demolab.com?user=lucasfhs&theme=transparent&hide_border=true"/>
 </p>
 
-## 📫 Connect with Me
 
-- Portfolio: [lucasfhs.com](https://www.lucasfhs.com/)
-- LinkedIn: [linkedin.com/in/lucasfhs](https://www.linkedin.com/in/lucasfhs/)
-- Email: [contato@lucasfhs.com](mailto:contato@lucasfhs.com)
-- Kaggle: [kaggle.com/lucasfhs](https://www.kaggle.com/lucasfhs)
